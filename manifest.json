@@ -1,10 +1,10 @@
 {
-  "version": 10,
-  "date_utc": "2026-10-12T02:01:13Z",
+  "version": 11,
+  "date_utc": "2026-10-19T02:01:12Z",
   "file": "radares_es.bin",
-  "size": 43390,
-  "sha256": "81e5242de73ab43c3a6e9e86895cd1b8a79d0b713fe879c48618b48ec13433f0",
+  "size": 43742,
+  "sha256": "5b21cdc6c3d6e0f8c0a3e21ced08a7ae93b8fb08f48762e4712f8e645b866d12",
   "url": "https://raw.githubusercontent.com/Sergiob1982/zerohub-radar-db/main/radares_es.bin",
   "sig_alg": "RSA-3072-SHA256",
-  "sig": "rWX6Scg51oCm93lLbTDAv4XwtES/wJXjXQ0mHoAG5fA4A101BU1z5w17vQjNw7LIhnV5Ir01CoXuKXEhwof0rpdXmh5qR5Xcmq+PNqSYPLw1L3d+AdWK77XY8d1OFXbZ7YUQbFam8bNqeGS8OPgtnBtOy7tK0ntTKZY6r9NZ68YS9RRZEDE0FRBvHh/qwVZsgZ0EKG72ppY2Mn6Ti0fpgs7R6vzFoo10eiEWC0K6KKe5YKypLa3zDbLRWUX3EXyPsOeMgYSTzqLvkfZFkWkYaWhvQIhYlvNDe3EP+M40HbLtKDWSfk2/+gvzFmg+Kqo5HrzMEGj+Uzn3LsoTTtWXGPxRUHke6Yh/Qh4kNDyWHQgximm34F0/MdSWowC6r5Xp/DUbxwZj9tHPk6NuEm0hrO39VpfV9+Hbw3DQ/nztWGX+FJXOK22qEz9ZPx+BpbpbiNm02PIUCwhHgZ27HeAFZjW8VBjGLq7bDxERYlq40PauC7lSYRhYeyINX5LS6E5k"
+  "sig": "h90WDMvOvko65xpf2h01aU/7foOnNJpb3WvixWtC05Hxmx5y++5IFoIh7p+UgwNqmunl+IY2L0TcfaFvR8GoQs1Z1Sk/EFveuGRDkMuXoIG7OkM0r3IjN5JMDPIel7Vf/lde0Q3VRiVdlZA+hEVzeZKv0gkkFk24LFO1hn0SzILveXl3syljOk6u1TOd4cUbQVY+yyg9pDoJbe8AZLaxudjOCG9TEQKhRbryQAU1zbf7VAHb+Je7SroDcl38vrs+Iw6dptQzg2sp1H49eu3QL/ty7ffHfFdCeIm7VzzJGsSJm1aXpsrc2LhTTNW65SMZa5eJyJsGR7D1rhsZcPVwe5t5ve9iEa/t9fsN/EHhGG6wmGqZmHcjbbvmeS3248ODX/EllaB2qyO7aNQYu3uZUWkRmBel02olQEpMy/7Y3cD9CtdtKtFkUYUoD28Vk7bCUfMsfPQg+ayPTXlC0USfBx1Xu+v9D9TtzOcSboS+NiOceYDIBIKoRt9EwXE7lTDZ"
 }
